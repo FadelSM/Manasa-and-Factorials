@@ -1,1 +1,0 @@
-# Manasa-and-Factorials
